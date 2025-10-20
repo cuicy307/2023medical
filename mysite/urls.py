@@ -20,4 +20,5 @@ from userinfo import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', views.show_userinfo, name='home'),
+    path('singlepage/', include('singlepage.urls')),
 ]
